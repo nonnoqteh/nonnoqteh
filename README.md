@@ -11,7 +11,15 @@
 <img src="https://komarev.com/ghpvc/?username=nonnoqteh&color=00ff41&style=flat-square&label=TRACE+COUNT" alt="Profile Views" />
 <img src="https://img.shields.io/badge/NODE-IRAN-0D1117?style=flat-square&labelColor=0D1117&color=00FF41" alt="Location" />
 <img src="https://img.shields.io/badge/FIREWALL-ACTIVE-0D1117?style=flat-square&labelColor=0D1117&color=00FF41" alt="Firewall" />
+<img src="https://img.shields.io/badge/STRATEGY-CHESS_GRID-0D1117?style=flat-square&labelColor=0D1117&color=00FF41" alt="Strategy" />
 <img src="https://img.shields.io/badge/CLEARANCE-ROOT-0D1117?style=flat-square&labelColor=0D1117&color=00FF41" alt="Clearance" />
+
+<br/><br/>
+
+<!-- Matrix Handshake Artwork -->
+<img src="./assets/creation-matrix.jpg" width="460" alt="Matrix Creation Handshake" />
+<br/>
+<sub><code>// HANDSHAKE_PROTOCOL :: MAN_AND_MACHINE [0x01 ──▶ 0xFF]</code></sub>
 
 </div>
 
@@ -27,12 +35,38 @@
                                   |_|              
 ----------------------------------------------------
 USER       : Nawid Dadwar (@nonnoqteh)
-OS         : ctOS v4.0 // Terminal Edition
+OS         : ctOS v4.0 // Tactical Chess Edition
 HOST       : Iran_Node_01
 SHELL      : zsh / powershell
 STACK      : TypeScript · JavaScript · React · Express · SQLite · Bash
-FOCUS      : CLI Aesthetics · Interactive UIs · PWAs & Android
+STRATEGY   : Think 5 moves ahead // Every commit is a move on the board
 MOTTO      : "Try To Be Better..."
+```
+
+---
+
+### `>_` `./chess_engine --board --eval`
+
+```text
+   a   b   c   d   e   f   g   h
+ ┌───┬───┬───┬───┬───┬───┬───┬───┐
+8│ ♜ │ ░ │ ♝ │ ♛ │ ♚ │ ♝ │ ░ │ ♜ │8   [ ctOS_TACTICAL_ENGINE v2.4 ]
+ ├───┼───┼───┼───┼───┼───┼───┼───┤
+7│ ♟ │ ♟ │ ░ │ ♟ │ ░ │ ♟ │ ♟ │ ♟ │7   OPENING : Sicilian Defense (B20)
+ ├───┼───┼───┼───┼───┼───┼───┼───┤
+6│ ░ │   │ ♞ │   │ ♟ │ ♞ │ ░ │   │6   EVAL    : +0.85 (Initiative: White)
+ ├───┼───┼───┼───┼───┼───┼───┼───┤
+5│   │ ░ │   │ ░ │   │ ░ │   │ ░ │5   DEPTH   : 24 ply // Nodes: 1.4M/s
+ ├───┼───┼───┼───┼───┼───┼───┼───┤
+4│ ░ │   │ ░ │ ♘ │ ♙ │   │ ░ │   │4   STATUS  : "Control the center,
+ ├───┼───┼───┼───┼───┼───┼───┼───┤              own the endgame."
+3│   │ ░ │ ♘ │ ░ │   │ ░ │   │ ░ │3
+ ├───┼───┼───┼───┼───┼───┼───┼───┤   > 1. e4 c5 2. Nf3 Nc6 3. d4 cxd4
+2│ ♙ │ ♙ │ ♙ │ ░ │   │ ♙ │ ♙ │ ♙ │2   > 4. Nxd4 Nf6 5. Nc3 e6 ...
+ ├───┼───┼───┼───┼───┼───┼───┼───┤
+1│ ♖ │ ░ │ ♗ │ ♕ │ ♔ │ ♗ │ ░ │ ♖ │1   [ NEXT_MOVE: Be3 // LOCKED ]
+ └───┴───┴───┴───┴───┴───┴───┴───┘
+   a   b   c   d   e   f   g   h
 ```
 
 ---
