@@ -79,20 +79,47 @@ MOTTO      : "Try To Be Better..."
 
 ---
 
-### `>_` `htop --user nonnoqteh`
+### `>_` `htop --user nonnoqteh --telemetry`
 
 <div align="center">
 
+<!-- Stats & Top Languages -->
 <img height="165em" src="https://github-readme-stats.vercel.app/api?username=nonnoqteh&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00FF41&icon_color=00FF41&text_color=C9D1D9" alt="GitHub Stats" />
 <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nonnoqteh&layout=compact&hide_border=true&bg_color=0D1117&title_color=00FF41&text_color=C9D1D9" alt="Top Languages" />
 
 <br/>
 
+<!-- Streak Stats -->
 <img src="https://streak-stats.demolab.com?user=nonnoqteh&hide_border=true&background=0D1117&ring=00FF41&fire=00FF41&currStreakLabel=00FF41&sideLabels=C9D1D9&dates=8B949E" alt="GitHub Streak" />
+
+<br/><br/>
+
+<!-- Detailed Activity & Productive Time Charts -->
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=nonnoqteh&theme=github_dark" alt="Profile Details Timeline" />
 
 <br/>
 
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=nonnoqteh&theme=github_dark&utcOffset=3.5" alt="Productive Time Chart" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=nonnoqteh&theme=github_dark" alt="Repos Per Language" />
+
+<br/><br/>
+
+<!-- Contribution Activity Graph -->
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=nonnoqteh&bg_color=0D1117&color=00FF41&line=00FF41&point=FFFFFF&area=true&hide_border=true" alt="Activity Graph" />
+
+<br/>
+
+<!-- Matrix Trophies -->
+<img src="https://github-profile-trophy.vercel.app/?username=nonnoqteh&theme=matrix&no-frame=true&no-bg=true&margin-w=6&column=4" alt="GitHub Trophies" />
+
+<br/><br/>
+
+<!-- Animated Contribution Snake -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nonnoqteh/nonnoqteh/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/nonnoqteh/nonnoqteh/output/github-contribution-grid-snake.svg" />
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/nonnoqteh/nonnoqteh/output/github-contribution-grid-snake-dark.svg" />
+</picture>
 
 </div>
 
