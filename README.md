@@ -1,30 +1,64 @@
 <div align="center">
 
-<!-- ctOS / Terminal Typing Header -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3200&pause=900&color=00FF41&center=true&vCenter=true&width=720&lines=ctOS_v4.0+%2F%2F+root%40nonnoqteh%3A~%24+whoami;Nawid+Dadwar+%E2%80%94+Full-Stack+Builder+%26+CLI+Craftsman;Initializing+modules...+%5B+STATUS%3A+Try+To+Be+Better...+%5D" alt="Typing SVG" />
+<!-- Top Cyber Header -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:002B0B,100:00FF41&height=150&section=header&text=nonnoqteh&fontSize=56&fontColor=00FF41&fontAlignY=38&desc=ctOS_v4.0%20//%20ACCESS%20GRANTED&descAlignY=64&descSize=16&animation=twinkling" width="100%" alt="Header Banner" />
+
+<!-- Animated Terminal Prompt -->
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=00FF41&center=true&vCenter=true&width=720&lines=root%40nonnoqteh%3A~%24+ssh+-i+~/.ssh/ctos_key+iran-node-01;Authenticating+Nawid+Dadwar...+%5BOK%5D;Motto%3A+%22Try+To+Be+Better...%22+%7C+Session+Encrypted" alt="Typing SVG" />
 
 <br/>
 
 <img src="https://komarev.com/ghpvc/?username=nonnoqteh&color=00ff41&style=flat-square&label=TRACE+COUNT" alt="Profile Views" />
 <img src="https://img.shields.io/badge/NODE-IRAN-0D1117?style=flat-square&labelColor=0D1117&color=00FF41" alt="Location" />
-<img src="https://img.shields.io/badge/STATUS-ONLINE-0D1117?style=flat-square&labelColor=0D1117&color=00FF41" alt="Status" />
+<img src="https://img.shields.io/badge/FIREWALL-ACTIVE-0D1117?style=flat-square&labelColor=0D1117&color=00FF41" alt="Firewall" />
+<img src="https://img.shields.io/badge/CLEARANCE-ROOT-0D1117?style=flat-square&labelColor=0D1117&color=00FF41" alt="Clearance" />
 
 </div>
 
 ---
 
-### `>_` `cat /etc/ctos/identity.json`
+### `>_` `neofetch --ctos`
 
-```json
-{
-  "handle": "nonnoqteh",
-  "name": "Nawid Dadwar",
-  "location": "Iran",
-  "motto": "Try To Be Better...",
-  "core_stack": ["TypeScript", "JavaScript", "React", "Express", "SQLite", "Bash"],
-  "focus": ["Interactive Web UIs", "Terminal & SSH Aesthetics", "PWAs & Android"]
-}
+```yaml
+ _ __   ___  _ __  _ __   ___   __ _| |_ ___| |__  
+| '_ \ / _ \| '_ \| '_ \ / _ \ / _` | __/ _ \ '_ \ 
+| | | | (_) | | | | | | | (_) | (_| | ||  __/ | | |
+|_| |_|\___/|_| |_|_| |_|\___/ \__, |\__\___|_| |_|
+                                  |_|              
+----------------------------------------------------
+USER       : Nawid Dadwar (@nonnoqteh)
+OS         : ctOS v4.0 // Terminal Edition
+HOST       : Iran_Node_01
+SHELL      : zsh / powershell
+STACK      : TypeScript · JavaScript · React · Express · SQLite · Bash
+FOCUS      : CLI Aesthetics · Interactive UIs · PWAs & Android
+MOTTO      : "Try To Be Better..."
 ```
+
+---
+
+### `>_` `./uplink --socials`
+
+<div align="center">
+
+<!-- TODO: لینک شبکه‌های اجتماعی خودت رو جایگزین کن -->
+<a href="https://t.me/YOUR_TELEGRAM" target="_blank">
+  <img src="https://img.shields.io/badge/Telegram-0D1117?style=for-the-badge&logo=telegram&logoColor=00FF41" alt="Telegram" />
+</a>
+<a href="https://linkedin.com/in/YOUR_LINKEDIN" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=00FF41" alt="LinkedIn" />
+</a>
+<a href="https://x.com/YOUR_X_HANDLE" target="_blank">
+  <img src="https://img.shields.io/badge/X_%2F_Twitter-0D1117?style=for-the-badge&logo=x&logoColor=00FF41" alt="X" />
+</a>
+<a href="https://instagram.com/YOUR_INSTAGRAM" target="_blank">
+  <img src="https://img.shields.io/badge/Instagram-0D1117?style=for-the-badge&logo=instagram&logoColor=00FF41" alt="Instagram" />
+</a>
+<a href="mailto:your.email@example.com">
+  <img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=00FF41" alt="Email" />
+</a>
+
+</div>
 
 ---
 
@@ -45,16 +79,6 @@
 
 ---
 
-### `>_` `netstat --active-nodes`
-
-| Module | Stack | Description |
-| :--- | :---: | :--- |
-| [`ctos-login`](https://github.com/nonnoqteh/ctos-login) | `Shell` | Watch Dogs / ctOS style animated SSH login banner with `chafa` image support and live telemetry |
-| [`planerjo`](https://github.com/nonnoqteh/planerjo) | `TypeScript` | Smart Persian Student Planner built with React, Express, SQLite, PWA & Android |
-| [`portfolio`](https://github.com/nonnoqteh/portfolio) | `HTML` | ن.نُقطه — Bilingual personal portfolio with interactive UI demos & 7 playable mini-games |
-
----
-
 ### `>_` `htop --user nonnoqteh`
 
 <div align="center">
@@ -72,8 +96,7 @@
 
 </div>
 
----
-
 <div align="center">
-  <sub><code>[ EOF // ctOS_SESSION_ACTIVE // nonnoqteh ]</code></sub>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:002B0B,100:00FF41&height=90&section=footer" width="100%" alt="Footer Banner" />
+  <sub><code>[ EOF // ctOS_SESSION_ENCRYPTED // nonnoqteh ]</code></sub>
 </div>
