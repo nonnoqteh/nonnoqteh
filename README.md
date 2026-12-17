@@ -121,6 +121,17 @@ MOTTO      : "Try To Be Better..."
 
 </div>
 
+---
+
+### `>_` `./support --donate`
+
+| Channel | Network / Type | Address / Number |
+| :--- | :--- | :--- |
+| **USDT** | `BSC (BEP20)` | `0x12a51C9cAe93D91Fb2b3a579aC8ED9d9EF50DE7C` |
+| **TRX** | `TRC-20` | `TW61xDG1JFohBzALGxK1EXUWnboi13S8f9` |
+| **Card to Card** | `Bank Card` | `6219861928379360` |
+| **Sheba (IBAN)** | `IR` | `IR650560611828005315402601` |
+
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:002B0B,100:00FF41&height=90&section=footer" width="100%" alt="Footer Banner" />
   <sub><code>[ EOF // ctOS_SESSION_ENCRYPTED // nonnoqteh ]</code></sub>
