@@ -123,11 +123,11 @@ MOTTO      : "Try To Be Better..."
 
 ---
 
-### ⚡ `>_` `./support --donate`
+### ☕ `>_` `./support --donate`
 
 <div align="center">
 
-<sub>💻 If my projects helped you or sparked an idea, you can fuel the terminal ☕</sub>
+<sub>☕ یه فنجان قهوه برام بخر</sub>
 
 </div>
 
