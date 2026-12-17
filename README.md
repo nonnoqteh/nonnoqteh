@@ -129,16 +129,31 @@ MOTTO      : "Try To Be Better..."
 
 <sub>💻 If my projects helped you or sparked an idea, you can fuel the terminal ☕</sub>
 
-<br/><br/>
-
-| Method | Network | Address / Number |
-| :--- | :---: | :--- |
-| <img src="./assets/usdt.svg" width="22" align="absmiddle" /> **USDT** | ![BEP20](https://img.shields.io/badge/BSC_BEP20-0D1117?style=flat-square&color=26A17B) | `0x12a51C9cAe93D91Fb2b3a579aC8ED9d9EF50DE7C` |
-| <img src="./assets/trx.svg" width="22" align="absmiddle" /> **TRX** | ![TRC20](https://img.shields.io/badge/TRC--20-0D1117?style=flat-square&color=EF0027) | `TW61xDG1JFohBzALGxK1EXUWnboi13S8f9` |
-| <img src="./assets/card.svg" width="22" align="absmiddle" /> **Card to Card** | ![CARD](https://img.shields.io/badge/BANK_CARD-0D1117?style=flat-square&color=00FF41) | `6219861928379360` |
-| <img src="./assets/sheba.svg" width="22" align="absmiddle" /> **Sheba (IBAN)** | ![IBAN](https://img.shields.io/badge/IR_SHEBA-0D1117?style=flat-square&color=00FF41) | `IR650560611828005315402601` |
-
 </div>
+
+<img src="./assets/usdt.svg" width="22" align="absmiddle" /> **USDT** · ![BEP20](https://img.shields.io/badge/BSC_BEP20-0D1117?style=flat-square&color=26A17B)
+
+```text
+0x12a51C9cAe93D91Fb2b3a579aC8ED9d9EF50DE7C
+```
+
+<img src="./assets/trx.svg" width="22" align="absmiddle" /> **TRX** · ![TRC20](https://img.shields.io/badge/TRC--20-0D1117?style=flat-square&color=EF0027)
+
+```text
+TW61xDG1JFohBzALGxK1EXUWnboi13S8f9
+```
+
+<img src="./assets/card.svg" width="22" align="absmiddle" /> **Card to Card** · ![CARD](https://img.shields.io/badge/BANK_CARD-0D1117?style=flat-square&color=00FF41)
+
+```text
+6219861928379360
+```
+
+<img src="./assets/sheba.svg" width="22" align="absmiddle" /> **Sheba (IBAN)** · ![IBAN](https://img.shields.io/badge/IR_SHEBA-0D1117?style=flat-square&color=00FF41)
+
+```text
+IR650560611828005315402601
+```
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:002B0B,100:00FF41&height=90&section=footer" width="100%" alt="Footer Banner" />
